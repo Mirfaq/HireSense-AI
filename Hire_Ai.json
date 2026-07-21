@@ -163,7 +163,7 @@
     },
     {
       "parameters": {
-        "sendTo": "shamaiemshabbir3@gmail.com",
+        "sendTo": "mirfaqjavaid@gmail.com",
         "subject": "New Candidate Alert!",
         "emailType": "text",
         "message": "=Hey! We got a new candidate.\n\nMatch Score: {{ $('Edit Fields1').item.json.match_score }}\nCandidate Name: {{ $('Edit Fields1').item.json.candidate_name }}\nEmail: {{ $('Edit Fields1').item.json.sender_email }}\n\nPlease review their application when you have a chance.\n",
