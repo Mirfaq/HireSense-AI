@@ -58,4 +58,4 @@ For each resume, the AI returns a structured JSON result:
 
 ## 👥 Credits
 
-Built by **Nuaib** and **[Your Name]**. 🚀
+Built by **Mirfaq Javaid** . 🚀
